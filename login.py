@@ -1,0 +1,7 @@
+print("Enter your details: ")
+print("Enter your username: ")
+username = input()
+print("Enter your password: ")
+password = input()
+print("Logging in...")
+print(f"Welcome back, {username}!")
